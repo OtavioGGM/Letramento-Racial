@@ -227,8 +227,7 @@
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=7Vsy9d1imsM",
-        "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista",
-        "descricao": "Vídeo desenvolvido pelo 2ºE - DS em 2026"
+        "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista"
       }
     ],
     "creditos": "",
@@ -249,13 +248,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/2a-ds/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "Composição visual sobre eurocentrismo e a posição do negro nas narrativas ocidentais",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/2a-ds/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": "Materiais produzidos pela turma 2A DS sobre o eurocentrismo."
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -276,13 +281,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/3b/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/3b/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -303,13 +314,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/3c/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/3c/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -321,7 +338,7 @@
   {
     "id": "politicas-publicas-afirmativas",
     "slug": "politicas-publicas-afirmativas",
-    "titulo": "",
+    "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural",
     "descricao": "",
     "objetivoPedagogico": "",
     "categoria": "turma",
@@ -330,13 +347,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/2d-adm/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/2d-adm/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://youtu.be/15NsoBsuZak",
+        "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural"
       }
     ],
     "creditos": "",
@@ -357,13 +380,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/1e/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/1e/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -384,13 +413,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/3a-adm/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/3a-adm/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://youtu.be/nBEX_JEU340",
+        "titulo": "Epistemicídio: constatação e reações"
       }
     ],
     "creditos": "",
@@ -411,13 +446,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/1a/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/1a/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -438,13 +479,19 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/2b/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/2b/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
@@ -465,16 +512,21 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/1b/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/1b/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
       }
     ],
-    "creditos": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],    "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
@@ -492,13 +544,283 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/3a/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/3a/em_construcao.webp",
+        "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://youtu.be/4P7-h3En-vQ",
+        "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra"
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "racismo-estrutural-bases-historicas",
+    "slug": "racismo-estrutural-bases-historicas",
+    "titulo": "Problematizando o racismo estrutural: as bases históricas do racismo no Brasil",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "3b-ds",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://youtu.be/tX6Rv3itXwc",
+        "titulo": "Problematizando o Racismo Estrutural: as bases históricas do racismo no Brasil"
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "antirracismo-compromisso",
+    "slug": "antirracismo-compromisso",
+    "titulo": "O antirracismo como compromisso de todos",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "1f",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "informacao-combate-racismo",
+    "slug": "informacao-combate-racismo",
+    "titulo": "A informação como combate ao racismo",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "1g",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://youtu.be/4ZNsgnrEK-4",
+        "titulo": "A informação como combate ao racismo"
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "onde-quando-falar-racismo",
+    "slug": "onde-quando-falar-racismo",
+    "titulo": "Onde e quando falar sobre racismo",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "1c",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "",
+    "slug": "",
+    "titulo": "",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "alvo-guerra-drogas",
+    "slug": "alvo-guerra-drogas",
+    "titulo": "O alvo da guerra às drogas",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "1d",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "relacionamentos-inter-raciais",
+    "slug": "relacionamentos-inter-raciais",
+    "titulo": "Relacionamentos inter-raciais",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "2f",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
+    "creditos": "",
+    "dataPublicacao": "2026-11-26",
+    "destaque": false,
+    "publicado": true,
+    "demonstracao": false
+  },
+  {
+    "id": "cinema-negro",
+    "slug": "cinema-negro",
+    "titulo": "Cinema negro",
+    "descricao": "",
+    "objetivoPedagogico": "",
+    "categoria": "turma",
+    "turmaId": "2c-adm",
+    "ano": 2026,
+    "professorResponsavel": "",
+    "disciplinas": [],
+    "temas": [""],
+    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapaAlt": "",
+    "imagens": [
+      {
+        "src": "/images/projetos/turmas/em_construcao.webp",
+        "alt": "",
+        "legenda": ""
+      }
+    ],
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
       }
     ],
     "creditos": "",
