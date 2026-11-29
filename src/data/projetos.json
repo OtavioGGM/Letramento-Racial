@@ -698,39 +698,6 @@
     "demonstracao": false
   },
   {
-    "id": "",
-    "slug": "",
-    "titulo": "",
-    "descricao": "",
-    "objetivoPedagogico": "",
-    "categoria": "turma",
-    "turmaId": "",
-    "ano": 2026,
-    "professorResponsavel": "",
-    "disciplinas": [],
-    "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
-    "imagens": [
-      {
-        "src": "/images/projetos/turmas/em_construcao.webp",
-        "alt": "",
-        "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
-      }
-    ],
-    "creditos": "",
-    "dataPublicacao": "2026-11-26",
-    "destaque": false,
-    "publicado": true,
-    "demonstracao": false
-  },
-  {
     "id": "alvo-guerra-drogas",
     "slug": "alvo-guerra-drogas",
     "titulo": "O alvo da guerra às drogas",
