@@ -450,7 +450,7 @@
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
+        "src": "/images/projetos/turmas/1a/poster1.webp",
         "alt": "",
         "legenda": ""
       }
@@ -544,11 +544,36 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
+    "imagemCapa": "/images/projetos/turmas/3a/musica.webp",
+    "imagemCapaAlt": "Capa do projeto A riqueza da cultura negra",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
+        "src": "/images/projetos/turmas/3a/porta.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/musica.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/mascaras.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/roupas.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/lousa1.webp",
+        "alt": "Capa do projeto A riqueza da cultura negra",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/lousa2.webp",
         "alt": "",
         "legenda": ""
       }
@@ -557,6 +582,10 @@
       {
         "url": "https://youtu.be/4P7-h3En-vQ",
         "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra"
+      },
+      {
+        "url": "https://youtu.be/xyyMLejliWU",
+        "titulo": "Visita à sala do 3ºA para apresentação do projeto"
       }
     ],
     "creditos": "",
