@@ -413,11 +413,26 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
+    "imagemCapa": "/images/projetos/turmas/3a-adm/capa.webp",
+    "imagemCapaAlt": "Alunos do 3ºA ADM posando para a capa do projeto Epistemicídio: constatação e reações",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
+        "src": "/images/projetos/turmas/3a-adm/capa.webp",
+        "alt": "Alunos do 3ºA ADM posando para a capa do projeto Epistemicídio: constatação e reações",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a-adm/foto1.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a-adm/foto2.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a-adm/plateia.webp",
         "alt": "",
         "legenda": ""
       }
@@ -771,19 +786,34 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/2f/capa.webp",
     "imagemCapaAlt": "",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
+        "src": "/images/projetos/turmas/2f/foto1.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2f/foto2.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2f/foto3.webp",
+        "alt": "",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2f/foto4.webp",
         "alt": "",
         "legenda": ""
       }
     ],
     "videos": [
       {
-        "url": "",
-        "titulo": ""
+        "url": "https://youtube.com/shorts/wlPE-QlDhqA?feature=share",
+        "titulo": "Apresentação do 2ºF (2026)"
       }
     ],
     "creditos": "",
