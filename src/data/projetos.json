@@ -621,12 +621,42 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
+    "imagemCapa": "/images/projetos/turmas/3b-ds/capa.webp",
+    "imagemCapaAlt": "Capa do projeto Problematizando o racismo estrutural",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
-        "alt": "",
+        "src": "/images/projetos/turmas/3b-ds/foto1.webp",
+        "alt": "Alunos do 3º DS apresentando o projeto Problematizando o racismo estrutural",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/arvore1.webp",
+        "alt": "Árvore representativa do projeto Problematizando o racismo estrutural",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/marca1.webp",
+        "alt": "Mural de marcas dos alunos que assistiram a apresentação do projeto Problematizando o racismo estrutural",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/poster1.webp",
+        "alt": "Poster de Florestan Fernandes, um dos autores que foi homenageado no projeto Problematizando o racismo estrutural",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/poster2.webp",
+        "alt": "Poster de Abdias do Nascimento, um dos autores que foi homenageado no projeto Problematizando o racismo estrutural e outro poster com uma frase sobre o racismo estrutural",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/slide1.webp",
+        "alt": "Slide sobre a frase 'Numa sociedade racista, não basta não ser racista, é preciso ser antirracista', de Angela Davis, durante a apresentação",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3b-ds/slide2.webp",
+        "alt": "Slide representando a luta pelo movimento negro através de uma criança negra estendendo seu braço de punho fechado para o alto de costas",
         "legenda": ""
       }
     ],
