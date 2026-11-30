@@ -1,6 +1,5 @@
 [
-  {
-    "id": "educador-001",
+  {"id": "educador-001",
     "slug": "abertura-solene-letramento-racial",
     "titulo": "Abertura solene do Projeto Letramento Racial",
     "descricao": "",
@@ -62,8 +61,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "educador-002",
+  {"id": "educador-002",
     "slug": "blues-como-protesto",
     "titulo": "Blues como protesto: a história da música negra",
     "descricao": "",
@@ -110,8 +108,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "educador-003",
+  {"id": "educador-003",
     "slug": "olhar-negro-na-fotografia",
     "titulo": "Olhar negro na fotografia",
     "descricao": "",
@@ -163,8 +160,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "racismo-no-brasil",
+  {"id": "racismo-no-brasil",
     "slug": "racismo-no-brasil",
     "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista",
     "descricao": "",
@@ -236,8 +232,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "negro-mundo-brancos",
+  {"id": "negro-mundo-brancos",
     "slug": "negro-mundo-brancos",
     "titulo": "O negro no mundo dos brancos: eurocentrismo",
     "descricao": "",
@@ -249,12 +244,12 @@
     "disciplinas": [],
     "temas": [""],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "Composição visual sobre eurocentrismo e a posição do negro nas narrativas ocidentais",
+    "imagemCapaAlt": "",
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
-        "legenda": "Materiais produzidos pela turma 2A DS sobre o eurocentrismo."
+        "legenda": ""
       }
     ],
     "videos": [
@@ -269,8 +264,7 @@
     "publicado": true,
     "demonstracao": false
   },  
-  {
-    "id": "lugar-do-negro",
+  {"id": "lugar-do-negro",
     "slug": "lugar-do-negro",
     "titulo": "O lugar do negro: desnaturalizando o olhar condicionado pelo racismo",
     "descricao": "",
@@ -302,8 +296,7 @@
     "publicado": true,
     "demonstracao": false
   },  
-  {
-    "id": "somos-racistas",
+  {"id": "somos-racistas",
     "slug": "somos-racistas",
     "titulo": "Somos racistas? É possível não ser racista numa sociedade racista?",
     "descricao": "",
@@ -335,8 +328,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "politicas-publicas-afirmativas",
+  {"id": "politicas-publicas-afirmativas",
     "slug": "politicas-publicas-afirmativas",
     "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural",
     "descricao": "",
@@ -368,8 +360,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "racismo-no-trabalho",
+  {"id": "racismo-no-trabalho",
     "slug": "racismo-no-trabalho",
     "titulo": "As dimensões do racismo no trabalho",
     "descricao": "",
@@ -401,8 +392,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "epistemicidio",
+  {"id": "epistemicidio",
     "slug": "epistemicidio",
     "titulo": "Epistemicídio: constatação e reações",
     "descricao": "",
@@ -449,8 +439,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "cultura-movimento-antirracista",
+  {"id": "cultura-movimento-antirracista",
     "slug": "cultura-movimento-antirracista",
     "titulo": "A cultura como movimento antirracista",
     "descricao": "",
@@ -482,8 +471,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "mulher-negra-sexualizacao",
+  {"id": "mulher-negra-sexualizacao",
     "slug": "mulher-negra-sexualizacao",
     "titulo": "O engrandecimento da mulher negra: reagindo à sexualização",
     "descricao": "",
@@ -515,8 +503,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "combate-violencia-racial",
+  {"id": "combate-violencia-racial",
     "slug": "combate-violencia-racial",
     "titulo": "Combatendo a violência racial: assumindo o combate ao racismo",
     "descricao": "",
@@ -547,8 +534,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "riqueza-cultura-negra",
+  {"id": "riqueza-cultura-negra",
     "slug": "riqueza-cultura-negra",
     "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra",
     "descricao": "",
@@ -609,8 +595,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "racismo-estrutural-bases-historicas",
+  {"id": "racismo-estrutural-bases-historicas",
     "slug": "racismo-estrutural-bases-historicas",
     "titulo": "Problematizando o racismo estrutural: as bases históricas do racismo no Brasil",
     "descricao": "",
@@ -642,8 +627,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "antirracismo-compromisso",
+  {"id": "antirracismo-compromisso",
     "slug": "antirracismo-compromisso",
     "titulo": "O antirracismo como compromisso de todos",
     "descricao": "",
@@ -675,8 +659,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "informacao-combate-racismo",
+  {"id": "informacao-combate-racismo",
     "slug": "informacao-combate-racismo",
     "titulo": "A informação como combate ao racismo",
     "descricao": "",
@@ -708,8 +691,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "onde-quando-falar-racismo",
+  {"id": "onde-quando-falar-racismo",
     "slug": "onde-quando-falar-racismo",
     "titulo": "Onde e quando falar sobre racismo",
     "descricao": "",
@@ -741,8 +723,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "alvo-guerra-drogas",
+  {"id": "alvo-guerra-drogas",
     "slug": "alvo-guerra-drogas",
     "titulo": "O alvo da guerra às drogas",
     "descricao": "",
@@ -774,8 +755,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "relacionamentos-inter-raciais",
+  {"id": "relacionamentos-inter-raciais",
     "slug": "relacionamentos-inter-raciais",
     "titulo": "Relacionamentos inter-raciais",
     "descricao": "",
@@ -822,8 +802,7 @@
     "publicado": true,
     "demonstracao": false
   },
-  {
-    "id": "cinema-negro",
+  {"id": "cinema-negro",
     "slug": "cinema-negro",
     "titulo": "Cinema negro",
     "descricao": "",
