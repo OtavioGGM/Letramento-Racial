@@ -94,7 +94,7 @@
       color: var(--marrom);
       font-size: 0.95rem;
     }
-    .corpo { padding: 1rem; }
+    .corpo { padding: 0.85rem; }
     .corpo--compacto {
       display: flex;
       flex-direction: column;
@@ -129,4 +129,12 @@
       outline: 3px solid var(--marrom);
       outline-offset: 2px;
     }
+    @media (max-width: 41.99em) {
+    .descricao-cartao {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      overflow: hidden;
+    }
+  }
   </style>
