@@ -715,12 +715,32 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
+    "imagemCapa": "/images/projetos/turmas/1g/capa.webp",
+    "imagemCapaAlt": "Capa do projeto A informação como combate ao racismo, exibindo a frase 'Ninguém nasce com preconceito: ele é ensinado.'",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
-        "alt": "",
+        "src": "/images/projetos/turmas/1g/foto1.webp",
+        "alt": "Decoração da sala de aula com posteres e fotografias de artistas negros",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/1g/foto2.webp",
+        "alt": "Frase escrita em lousa 'A informação de como combater o racismo'",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/1g/poster1.webp",
+        "alt": "Posteres com informações sobre o combate ao racismo",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/1g/poster2.webp",
+        "alt": "Cartaz com fotos de celebridades negras e frases relacionadas",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/1g/poster3.webp",
+        "alt": "Cartaz com informações sobre o combate ao racismo",
         "legenda": ""
       }
     ],
