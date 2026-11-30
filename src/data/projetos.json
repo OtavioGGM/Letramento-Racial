@@ -318,8 +318,8 @@
     ],
     "videos": [
       {
-        "url": "",
-        "titulo": ""
+        "url": "https://youtu.be/uMVrE8-KvLs",
+        "titulo": "Vídeo desenvolvido pelo 3ºC (2026)"
       }
     ],
     "creditos": "",
@@ -565,22 +565,22 @@
     "imagens": [
       {
         "src": "/images/projetos/turmas/3a/porta.webp",
-        "alt": "",
+        "alt": "Porta da sala com texto 'Letramento racial - 3ºA' e desenhos representativos",
         "legenda": ""
       },
       {
         "src": "/images/projetos/turmas/3a/musica.webp",
-        "alt": "",
+        "alt": "Mural estilizado em formato de uma mulher negra onde seu cabeço é formado por referências musicais da cultura negra",
         "legenda": ""
       },
       {
         "src": "/images/projetos/turmas/3a/mascaras.webp",
-        "alt": "",
+        "alt": "Representação em papel de máscaras africanas",
         "legenda": ""
       },
       {
         "src": "/images/projetos/turmas/3a/roupas.webp",
-        "alt": "",
+        "alt": "Exibição de vestimentas oriundas da cultura negra",
         "legenda": ""
       },
       {
@@ -590,7 +590,12 @@
       },
       {
         "src": "/images/projetos/turmas/3a/lousa2.webp",
-        "alt": "",
+        "alt": "Lousa com desenhos representando a riqueza da cultura negra",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/3a/foto1.webp",
+        "alt": "Plateia de alunos assistindo a apresentação sobre A riqueza da cultura negra",
         "legenda": ""
       }
     ],
