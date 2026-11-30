@@ -339,12 +339,27 @@
     "professorResponsavel": "",
     "disciplinas": [],
     "temas": [""],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
-    "imagemCapaAlt": "",
+    "imagemCapa": "/images/projetos/turmas/2d-adm/capa.webp",
+    "imagemCapaAlt": "Aluna do 2ºD ADM apresentando o projeto Políticas publicas afirmativas",
     "imagens": [
       {
-        "src": "/images/projetos/turmas/em_construcao.webp",
-        "alt": "",
+        "src": "/images/projetos/turmas/2d-adm/plateia1.webp",
+        "alt": "Plateia de alunos assistindo a apresentação sobre Políticas publicas afirmativas",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2d-adm/plateia2.webp",
+        "alt": "Plateia de alunos assistindo a apresentação sobre Políticas publicas afirmativas",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2d-adm/plateia3.webp",
+        "alt": "Plateia de alunos assistindo a apresentação sobre Políticas publicas afirmativas",
+        "legenda": ""
+      },
+      {
+        "src": "/images/projetos/turmas/2d-adm/foto1.webp",
+        "alt": "Mural da turma 2ºD ADM",
         "legenda": ""
       }
     ],
