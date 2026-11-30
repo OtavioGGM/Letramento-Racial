@@ -1,5 +1,6 @@
 [
-  {"id": "educador-001",
+  {
+    "id": "educador-001",
     "slug": "abertura-solene-letramento-racial",
     "titulo": "Abertura solene do Projeto Letramento Racial",
     "descricao": "",
@@ -12,6 +13,7 @@
     "temas": [],
     "imagemCapa": "/images/projetos/educadores/abertura-solene-letramento-racial/banda1.jpeg",
     "imagemCapaAlt": "Banda convidada se apresentando no evento",
+    "videos": [],
     "imagens": [
       {
         "src": "/images/projetos/educadores/abertura-solene-letramento-racial/slideConstrucaoDoRacismo.jpeg",
@@ -54,14 +56,14 @@
         "legenda": ""
       }
     ],
-    "videos": [],
     "creditos": "",
     "dataPublicacao": "2026-11-18",
     "destaque": true,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "educador-002",
+  {
+    "id": "educador-002",
     "slug": "blues-como-protesto",
     "titulo": "Blues como protesto: a história da música negra",
     "descricao": "",
@@ -74,6 +76,7 @@
     "temas": [],
     "imagemCapa": "/images/projetos/educadores/blues-como-protesto/slideCapa.jpeg",
     "imagemCapaAlt": "Capa do projeto Blues como protesto",
+    "videos": [],
     "imagens": [
       {
         "src": "/images/projetos/educadores/blues-como-protesto/slideCapa.jpeg",
@@ -101,14 +104,14 @@
         "legenda": ""
       }
     ],
-    "videos": [],
     "creditos": "",
     "dataPublicacao": "2026-11-17",
     "destaque": true,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "educador-003",
+  {
+    "id": "educador-003",
     "slug": "olhar-negro-na-fotografia",
     "titulo": "Olhar negro na fotografia",
     "descricao": "",
@@ -121,6 +124,7 @@
     "temas": [],
     "imagemCapa": "/images/projetos/educadores/olhar-negro-na-fotografia/capa.jpeg",
     "imagemCapaAlt": "Capa do projeto Olhar negro na fotografia",
+    "videos": [],
     "imagens": [
       {
         "src": "/images/projetos/educadores/olhar-negro-na-fotografia/santiago1.jpeg",
@@ -153,14 +157,14 @@
         "legenda": ""
       }
     ],
-    "videos": [],
     "creditos": "",
     "dataPublicacao": "2026-11-16",
     "destaque": true,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "racismo-no-brasil",
+  {
+    "id": "racismo-no-brasil",
     "slug": "racismo-no-brasil",
     "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista",
     "descricao": "",
@@ -170,9 +174,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/2e-ds/foto_3.webp",
     "imagemCapaAlt": "Capa do projeto Peculiaridades do racismo no Brasil",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=7Vsy9d1imsM",
+        "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/2e-ds/capa.webp",
@@ -220,19 +232,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=7Vsy9d1imsM",
-        "titulo": "Peculiaridades do racismo no Brasil: o equívoco de que o Brasil não é racista"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-24",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "negro-mundo-brancos",
+  {
+    "id": "negro-mundo-brancos",
     "slug": "negro-mundo-brancos",
     "titulo": "O negro no mundo dos brancos: eurocentrismo",
     "descricao": "",
@@ -242,9 +249,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "https://youtu.be/4ZNsgnrEK-4",
+        "titulo": "Apresentação desenvolvida pelo 2ºA - DS (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
@@ -252,19 +267,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/4ZNsgnrEK-4",
-        "titulo": "Apresentação desenvolvida pelo 2ºA - DS (2026)"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
-  },  
-  {"id": "lugar-do-negro",
+  },
+  {
+    "id": "lugar-do-negro",
     "slug": "lugar-do-negro",
     "titulo": "O lugar do negro: desnaturalizando o olhar condicionado pelo racismo",
     "descricao": "",
@@ -274,9 +284,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
@@ -284,19 +302,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
-  },  
-  {"id": "somos-racistas",
+  },
+  {
+    "id": "somos-racistas",
     "slug": "somos-racistas",
     "titulo": "Somos racistas? É possível não ser racista numa sociedade racista?",
     "descricao": "",
@@ -306,20 +319,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "https://youtu.be/uMVrE8-KvLs",
+        "titulo": "Vídeo desenvolvido pelo 3ºC (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "https://youtu.be/uMVrE8-KvLs",
-        "titulo": "Vídeo desenvolvido pelo 3ºC (2026)"
       }
     ],
     "creditos": "",
@@ -328,7 +343,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "politicas-publicas-afirmativas",
+  {
+    "id": "politicas-publicas-afirmativas",
     "slug": "politicas-publicas-afirmativas",
     "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural",
     "descricao": "",
@@ -338,9 +354,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/2d-adm/capa.webp",
     "imagemCapaAlt": "Aluna do 2ºD ADM apresentando o projeto Políticas publicas afirmativas",
+    "videos": [
+      {
+        "url": "https://youtu.be/15NsoBsuZak",
+        "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/2d-adm/plateia1.webp",
@@ -363,19 +387,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/15NsoBsuZak",
-        "titulo": "Políticas publicas afirmativas: reparação ao racismo estrutural"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "racismo-no-trabalho",
+  {
+    "id": "racismo-no-trabalho",
     "slug": "racismo-no-trabalho",
     "titulo": "As dimensões do racismo no trabalho",
     "descricao": "",
@@ -385,20 +404,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
       }
     ],
     "creditos": "",
@@ -407,7 +428,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "epistemicidio",
+  {
+    "id": "epistemicidio",
     "slug": "epistemicidio",
     "titulo": "Epistemicídio: constatação e reações",
     "descricao": "",
@@ -417,9 +439,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/3a-adm/capa.webp",
     "imagemCapaAlt": "Alunos do 3ºA ADM posando para a capa do projeto Epistemicídio: constatação e reações",
+    "videos": [
+      {
+        "url": "https://youtu.be/nBEX_JEU340",
+        "titulo": "Epistemicídio: constatação e reações"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/3a-adm/capa.webp",
@@ -442,19 +472,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/nBEX_JEU340",
-        "titulo": "Epistemicídio: constatação e reações"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "cultura-movimento-antirracista",
+  {
+    "id": "cultura-movimento-antirracista",
     "slug": "cultura-movimento-antirracista",
     "titulo": "A cultura como movimento antirracista",
     "descricao": "",
@@ -464,20 +489,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "https://youtu.be/RjulAM35YrI",
+        "titulo": "Apresentação do projeto do 1ºA (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/1a/poster1.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "https://youtu.be/RjulAM35YrI",
-        "titulo": "Apresentação do projeto do 1ºA (2026)"
       }
     ],
     "creditos": "",
@@ -486,7 +513,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "mulher-negra-sexualizacao",
+  {
+    "id": "mulher-negra-sexualizacao",
     "slug": "mulher-negra-sexualizacao",
     "titulo": "O engrandecimento da mulher negra: reagindo à sexualização",
     "descricao": "",
@@ -496,20 +524,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
       }
     ],
     "creditos": "",
@@ -518,7 +548,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "combate-violencia-racial",
+  {
+    "id": "combate-violencia-racial",
     "slug": "combate-violencia-racial",
     "titulo": "Combatendo a violência racial: assumindo o combate ao racismo",
     "descricao": "",
@@ -528,9 +559,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
@@ -538,18 +577,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
-      }
-    ],    "creditos": "",
+    "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "riqueza-cultura-negra",
+  {
+    "id": "riqueza-cultura-negra",
     "slug": "riqueza-cultura-negra",
     "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra",
     "descricao": "",
@@ -559,9 +594,21 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/3a/musica.webp",
     "imagemCapaAlt": "Capa do projeto A riqueza da cultura negra",
+    "videos": [
+      {
+        "url": "https://youtu.be/4P7-h3En-vQ",
+        "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra"
+      },
+      {
+        "url": "https://youtu.be/xyyMLejliWU",
+        "titulo": "Visita à sala do 3ºA para apresentação do projeto (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/3a/porta.webp",
@@ -599,23 +646,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/4P7-h3En-vQ",
-        "titulo": "A riqueza da cultura negra: explorando a diversidade da cultura negra"
-      },
-      {
-        "url": "https://youtu.be/xyyMLejliWU",
-        "titulo": "Visita à sala do 3ºA para apresentação do projeto (2026)"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "racismo-estrutural-bases-historicas",
+  {
+    "id": "racismo-estrutural-bases-historicas",
     "slug": "racismo-estrutural-bases-historicas",
     "titulo": "Problematizando o racismo estrutural: as bases históricas do racismo no Brasil",
     "descricao": "",
@@ -625,9 +663,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/3b-ds/capa.webp",
     "imagemCapaAlt": "Capa do projeto Problematizando o racismo estrutural",
+    "videos": [
+      {
+        "url": "https://youtu.be/tX6Rv3itXwc",
+        "titulo": "Vídeo desenvolvido pelo 3°B - DS  (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/3b-ds/foto1.webp",
@@ -665,19 +711,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/tX6Rv3itXwc",
-        "titulo": "Vídeo desenvolvido pelo 3°B - DS  (2026)"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "antirracismo-compromisso",
+  {
+    "id": "antirracismo-compromisso",
     "slug": "antirracismo-compromisso",
     "titulo": "O antirracismo como compromisso de todos",
     "descricao": "",
@@ -687,20 +728,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
       }
     ],
     "creditos": "",
@@ -709,7 +752,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "informacao-combate-racismo",
+  {
+    "id": "informacao-combate-racismo",
     "slug": "informacao-combate-racismo",
     "titulo": "A informação como combate ao racismo",
     "descricao": "",
@@ -719,9 +763,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/1g/capa.webp",
     "imagemCapaAlt": "Capa do projeto A informação como combate ao racismo, exibindo a frase 'Ninguém nasce com preconceito: ele é ensinado.'",
+    "videos": [
+      {
+        "url": "https://youtu.be/dSuyrZxfWp8",
+        "titulo": "Vídeo desenvolvido pelo 1ºG (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/1g/foto1.webp",
@@ -749,19 +801,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtu.be/dSuyrZxfWp8",
-        "titulo": "Vídeo desenvolvido pelo 1ºG (2026)"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "onde-quando-falar-racismo",
+  {
+    "id": "onde-quando-falar-racismo",
     "slug": "onde-quando-falar-racismo",
     "titulo": "Onde e quando falar sobre racismo",
     "descricao": "",
@@ -771,20 +818,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
       }
     ],
     "creditos": "",
@@ -793,7 +842,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "alvo-guerra-drogas",
+  {
+    "id": "alvo-guerra-drogas",
     "slug": "alvo-guerra-drogas",
     "titulo": "O alvo da guerra às drogas",
     "descricao": "",
@@ -803,20 +853,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "",
+        "titulo": ""
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "",
-        "titulo": ""
       }
     ],
     "creditos": "",
@@ -825,7 +877,8 @@
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "relacionamentos-inter-raciais",
+  {
+    "id": "relacionamentos-inter-raciais",
     "slug": "relacionamentos-inter-raciais",
     "titulo": "Relacionamentos inter-raciais",
     "descricao": "",
@@ -835,9 +888,17 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/2f/capa.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "https://youtube.com/shorts/wlPE-QlDhqA?feature=share",
+        "titulo": "Apresentação desenvolvida pelo 2ºF (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/2f/foto1.webp",
@@ -860,19 +921,14 @@
         "legenda": ""
       }
     ],
-    "videos": [
-      {
-        "url": "https://youtube.com/shorts/wlPE-QlDhqA?feature=share",
-        "titulo": "Apresentação desenvolvida pelo 2ºF (2026)"
-      }
-    ],
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
     "publicado": true,
     "demonstracao": false
   },
-  {"id": "cinema-negro",
+  {
+    "id": "cinema-negro",
     "slug": "cinema-negro",
     "titulo": "Cinema negro",
     "descricao": "",
@@ -882,20 +938,22 @@
     "ano": 2026,
     "professorResponsavel": "",
     "disciplinas": [],
-    "temas": [""],
+    "temas": [
+      ""
+    ],
     "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
     "imagemCapaAlt": "",
+    "videos": [
+      {
+        "url": "https://youtube.com/shorts/s46lsmCKg1U",
+        "titulo": "Trecho da apresentação do 2ºC - ADM (2026)"
+      }
+    ],
     "imagens": [
       {
         "src": "/images/projetos/turmas/em_construcao.webp",
         "alt": "",
         "legenda": ""
-      }
-    ],
-    "videos": [
-      {
-        "url": "https://youtube.com/shorts/s46lsmCKg1U",
-        "titulo": "Trecho da apresentação do 2ºC - ADM (2026)"
       }
     ],
     "creditos": "",
@@ -904,5 +962,4 @@
     "publicado": true,
     "demonstracao": false
   }
-
 ]

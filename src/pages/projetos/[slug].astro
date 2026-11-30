@@ -30,12 +30,6 @@ const temas = projeto.temas.map((id) => getTema(id)).filter(Boolean);
   <article class="secao">
     <div class="container estreito">
       {projeto.demonstracao && <AvisoDemonstracao />}
-      <h1>{projeto.titulo}</h1>
-      <p class="meta">
-        <strong>{categoria}</strong>
-        {responsavel && <span> | {responsavel}</span>}
-        <span> | {projeto.ano}</span>
-      </p>
 
       {projeto.slug === "abertura-solene-letramento-racial" || projeto.id === "educador-001" ? (
         <CarrosselCapa
@@ -56,6 +50,13 @@ const temas = projeto.temas.map((id) => getTema(id)).filter(Boolean);
         )
       )}
 
+      <h1>{projeto.titulo}</h1>
+      <p class="meta">
+        <strong>{categoria}</strong>
+        {responsavel && <span> | {responsavel}</span>}
+        <span> | {projeto.ano}</span>
+      </p>
+
       <p>{projeto.descricao}</p>
 
       {projeto.objetivoPedagogico && (
@@ -73,9 +74,9 @@ const temas = projeto.temas.map((id) => getTema(id)).filter(Boolean);
         <p><strong>Temas:</strong> {temas.map((t) => t.nome).join("; ")}</p>
       )}
 
-      <GaleriaFotos imagens={projeto.imagens} titulo={projeto.titulo} />
-
       <VideoYoutube videos={projeto.videos ?? []} tituloProjeto={projeto.titulo} />
+
+      <GaleriaFotos imagens={projeto.imagens} titulo={projeto.titulo} />
 
       {projeto.creditos && <p class="creditos"><strong>Créditos:</strong> {projeto.creditos}</p>}
 
