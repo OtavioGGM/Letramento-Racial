@@ -16,25 +16,9 @@ const temasOrdenados = [...temasValidos].sort((a, b) => (a.numero || 99) - (b.nu
       <p class="subtitulo">
         Registros, pesquisas e produções desenvolvidas no âmbito do projeto pedagógico de Letramento Racial da E. E. Profª Carolina Cintra da Silveira.
       </p>
-
-      <div class="aviso-estudantes" role="region" aria-label="Aviso sobre produções estudantis">
-        <div class="aviso-icone" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="8" x2="12" y2="12"></line>
-            <line x1="12" y1="16" x2="12.01" y2="16"></line>
-          </svg>
-        </div>
-        <div class="aviso-conteudo">
-          <h2>Produções das turmas em desenvolvimento</h2>
-          <p>
-             Os trabalhos, fotos e pesquisas dos 18 temas oficiais inspirados no livro <em>Pequeno Manual Antirracista</em> serão publicados progressivamente neste acervo.
-          </p>
-          <p>
-            Caso a apresentação da sua sala não esteja no acervo ou você queira solicitar uma edição/correção, entre em contato com <a href="mailto:letramento7@gmail.com"><strong>letramento7@gmail.com</strong></a>.
-          </p>
-        </div>
-      </div>
+      <p>
+        Caso a apresentação de sua sala não esteja no acervo ou você queira solicitar uma edição/correção, entre em contato com <a href="mailto:letramento7@gmail.com"><strong>letramento7@gmail.com</strong></a>.
+      </p>
     </div>
   </section>
 
@@ -131,35 +115,6 @@ const temasOrdenados = [...temasValidos].sort((a, b) => (a.numero || 99) - (b.nu
     font-size: 1.05rem;
     max-width: 48rem;
     margin-bottom: 2rem;
-  }
-
-  /* Aviso institucional sobre estudantes */
-  .aviso-estudantes {
-    display: flex;
-    gap: 1.25rem;
-    align-items: flex-start;
-    background: var(--branco);
-    border: 1px solid rgb(51 40 33 / 0.12);
-    border-left: 6px solid var(--terracota);
-    border-radius: var(--raio);
-    padding: 1.25rem 1.5rem;
-    box-shadow: 0 4px 12px rgb(51 40 33 / 0.05);
-  }
-  .aviso-icone {
-    color: var(--terracota);
-    flex-shrink: 0;
-    margin-top: 0.2rem;
-  }
-  .aviso-conteudo h2 {
-    font-size: 1.15rem;
-    margin-bottom: 0.35rem;
-    color: var(--marrom);
-  }
-  .aviso-conteudo p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: var(--marrom);
-    line-height: 1.5;
   }
 
   .fundo-branco {

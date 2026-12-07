@@ -305,7 +305,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -425,7 +425,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -492,7 +492,7 @@
     "temas": [
       ""
     ],
-    "imagemCapa": "/images/projetos/turmas/em_construcao.webp",
+    "imagemCapa": "/images/projetos/turmas/1a/poster1.webp",
     "imagemCapaAlt": "",
     "videos": [
       {
@@ -545,7 +545,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -580,7 +580,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -749,7 +749,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -839,7 +839,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -874,7 +874,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   },
   {
@@ -959,7 +959,7 @@
     "creditos": "",
     "dataPublicacao": "2026-11-26",
     "destaque": false,
-    "publicado": true,
+    "publicado": false,
     "demonstracao": false
   }
 ]
